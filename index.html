@@ -26,10 +26,10 @@
 
         <nav class="nav-links" id="navLinks">
             <a href="index.html" class="active">Home</a>
-            <a href="men">Men</a>
-            <a href="women">Women</a>
-            <a href="about">About</a>
-            <a href="contact">Contact</a>
+            <a href="men.html">Men</a>
+            <a href="women.html">Women</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
         </nav>
 
         <a href="appointment" class="appointment-btn">
@@ -142,7 +142,7 @@
 
             <div class="section-heading">
                 <p class="eyebrow dark">THE ZIGGS EXPERIENCE</p>
-                <h2>Tailored to <span>Perfection.</span></h2>
+                <h2>Tailored to Perfection.</h2>
                 <p>
                     Every detail matters. Every fit tells a story.
                     Discover personalized tailoring with ZIGGS.
@@ -255,6 +255,64 @@
 
 
     <script src="script.js"></script>
+    <script src="pages.js"></script>
+
+
+<!-- APPOINTMENT POPUP -->
+<div class="appointment-overlay" id="appointmentPopup">
+
+    <div class="appointment-modal">
+
+        <button class="close-appointment" id="closeAppointment">
+            &times;
+        </button>
+
+        <p class="appointment-subtitle">ZIGGS BESPOKE TAILORING</p>
+
+        <h2>Book an Appointment</h2>
+
+        <p class="appointment-description">
+            Let's create a suit that fits you perfectly.
+        </p>
+
+        <form id="appointmentForm">
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Age</label>
+            <input type="number" placeholder="Enter your age" min="1" max="120" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone number" required>
+
+            <label>Select Service</label>
+            <select required>
+                <option value="">Choose a service</option>
+                <option>Men's Suit</option>
+                <option>Women's Suit</option>
+                <option>Customized Suit</option>
+            </select>
+
+            <label>Preferred Date</label>
+            <input type="date" required>
+
+            <label>Additional Requirements</label>
+            <textarea placeholder="Tell us about your requirements"></textarea>
+
+            <button type="submit" class="appointment-submit">
+                BOOK APPOINTMENT
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
 
 </body>
 </html>
